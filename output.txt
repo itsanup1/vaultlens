@@ -1,0 +1,34 @@
+B.Tech in Computer Science Engineering (Data Science)
+Email: patilanup7748@gmail.com
+| Phone: +91 8788055125
+LinkedIn: linkedin.com/in/anupkumar-patil7748
+| GitHub: github.com/itsanup1
+PROFESSIONAL SUMMARY
+B.Tech Computer Science Engineering (Data Science) student with a CGPA of 8.72 and hands-on skills in Python, Java,
+JavaScript, React.js and SQL. Built KrishiSetu, an agritech web platform using React.js, FastAPI and PostgreSQL.
+Seeking an internship or entry-level role to apply technical skills, solve real problems and keep learning.
+EDUCATION
+B.Tech in Computer Science Engineering (Data Science)
+Expected Graduation: 2029
+R. C. Patel Institute of Technology, Shirpur
+CGPA: 8.72
+Class XII
+- Maharashtra State Board
+2025
+| 70.67%
+Class X - Maharashtra State Board
+2023
+| 90.40%
+TECHNICAL SKILLS
+Programming Languages: Python, C, Java, JavaScript
+Frameworks & Libraries: React.js, FastAPI, Tailwind CSS, NumPy, Pandas, Matplotlib
+Databases: SQL, MySQL, PostgreSQL
+Developer Tools & Platforms: Git, GitHub, VS Code, Jupyter Notebook, PyCharm, Antigravity
+Core Concepts: Object-Oriented Programming (OOP), Version Control, Debugging and Problem Solving
+PROJECTS
+KrishiSetu - Agritech E-commerce & Equipment Rental Platform
+Technologies: React.js, FastAPI, PostgreSQL
+e Developed an agritech platform for purchasing agricultural products such as seeds, fertilizers and farming
+essentials.
+e Implemented the application using React.js for the user interface, FastAPI for the backend and PostgreSQL for
+data storage.
